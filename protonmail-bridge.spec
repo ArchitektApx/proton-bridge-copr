@@ -3,13 +3,13 @@
 %global             debug_package %{nil}
 
 Name:               protonmail-bridge
-Version:            3.27.2
+Version:            3.27.3
 Release:            1%{?dist}
 Summary:            Proton Mail Bridge for Linux (aarch64)
 
 License:            GPLv3
 URL:                https://proton.me/mail/bridge
-Source0:            https://github.com/ArchitektApx/proton-bridge-copr/releases/download/v3.27.2/protonmail-bridge-linux-arm64.tar.gz
+Source0:            https://github.com/ArchitektApx/proton-bridge-copr/releases/download/v3.27.3/protonmail-bridge-linux-arm64.tar.gz
 Source1:            protonmail-bridge
 
 ExclusiveArch:  aarch64
@@ -66,6 +66,11 @@ gtk-update-icon-cache -f -t %{_datadir}/icons/hicolor
 /usr/lib/%{short_name}/bridge
 
 %changelog
+* Tue Dec 22 2026 ArchitektApx <architektapx@gehinors.ch> - 3.27.3
+- Added
+- BRIDGE-719: Added native TLS certificate installation support on Windows.
+- BRIDGE-720: Added a desktop notification and in-app reminder for existing Windows users to install the Bridge certificate.
+
 * Tue Nov 17 2026 ArchitektApx <architektapx@gehinors.ch> - 3.27.2
 - Added
 - BRIDGE-699: Added support for the oo7 keyring service.
